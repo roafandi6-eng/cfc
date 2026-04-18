@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JPM STORE - Premium Member Terpercaya</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+<style>
+/* (CSS KAMU TIDAK DIUBAH - SUDAH BAGUS) */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#667eea,#764ba2);
+min-height:100vh;
+overflow-x:hidden;
+}
+
+/* Loading */
+.loading-screen{
+position:fixed;top:0;left:0;width:100%;height:100%;
+display:flex;justify-content:center;align-items:center;
+background:linear-gradient(45deg,#ff6b6b,#4ecdc4);
+z-index:9999;color:white;
+}
+
+/* Button */
+.jpm-btn{cursor:pointer}
+
+/* Show price */
+.price-section{display:none}
+.price-section.show{display:block}
+</style>
+</head>
+
+<body>
+
+<div class="loading-screen" id="loadingScreen">
+<h2>🚀 JPM STORE</h2>
+</div>
+
+<div class="container">
+
+<div class="welcome">
+<h1>SELAMAT DATANG</h1>
+<button class="jpm-btn" id="jpmBtn">KLIK LIST JPM</button>
+</div>
+
+<div class="price-section" id="priceSection">
+<h2>DAFTAR HARGA</h2>
+
+<div class="price-grid">
+
+<div class="price-item"><div class="price-amount">5K</div><div>50 Member</div></div>
+<div class="price-item"><div class="price-amount">6K</div><div>60 Member</div></div>
+<div class="price-item"><div class="price-amount">7K</div><div>70 Member</div></div>
+<div class="price-item"><div class="price-amount">8K</div><div>80 Member</div></div>
+<div class="price-item"><div class="price-amount">9K</div><div>90 Member</div></div>
+<div class="price-item"><div class="price-amount">10K</div><div>100 Member</div></div>
+<div class="price-item"><div class="price-amount">15K</div><div>150 Member</div></div>
+<div class="price-item"><div class="price-amount">20K</div><div>200 Member</div></div>
+<div class="price-item"><div class="price-amount">25K</div><div>250 Member</div></div>
+
+<div class="price-item featured">
+<div class="price-amount">50K</div>
+<div>500 Member ⭐</div>
+</div>
+
+<div class="price-item full-member">
+<div class="price-amount">100K</div>
+<div>FULL MEMBER 💯</div>
+</div>
+
+</div>
+</div>
+
+</div>
+
+<!-- WA BUTTON -->
+<div class="whatsapp-float" onclick="orderNow()">
+<i class="fab fa-whatsapp"></i>
+</div>
+
+<script>
+// loading hilang
+window.onload = () => {
+setTimeout(()=>{
+document.getElementById("loadingScreen").style.display="none";
+},1000);
+};
+
+// tombol
+document.getElementById("jpmBtn").onclick = () => {
+document.getElementById("priceSection").classList.add("show");
+};
+
+// notif fake
+setInterval(()=>{
+console.log("User order masuk...");
+},5000);
+
+// WA
+function orderNow(){
+window.open("https://wa.me/6281234567890","_blank");
+}
+</script>
+
+</body>
+</html>
